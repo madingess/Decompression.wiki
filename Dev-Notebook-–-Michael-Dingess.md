@@ -6,7 +6,7 @@ Michael is currently looking for a Summer 2019 Internship and would be happy to 
 
 ## GCCR Word Count
 
-N/a
+754 
 
 ## Developer's Notes
 
