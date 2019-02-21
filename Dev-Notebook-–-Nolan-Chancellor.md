@@ -14,6 +14,9 @@ Date: 1/31/2019
 Date: 2/6/2019  
 &nbsp; &nbsp; First meeting with scrum master. Explained that I have been studying machine learning and plan to continue doing so. Biggest concern was the lack of customer communication.
 
+Date: 2/13/2019  
+&nbsp; &nbsp; Microsoft Teams set up for communicating with customer and exchanging files.
+
 Date: 2/18/2019  
 &nbsp; &nbsp; Began working on requirements specifications.
 
@@ -21,6 +24,6 @@ Date: 2/21/2019
 &nbsp; &nbsp; Completed requirements specifications.
 
 
-Developer Notes Word Count: 265  
-Total GCCR Word Count: ~1071  
+Developer Notes Word Count: 280  
+Total GCCR Word Count: ~1086  
 Does not include requirements spec
