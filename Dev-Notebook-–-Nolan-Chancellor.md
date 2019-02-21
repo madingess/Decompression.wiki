@@ -14,10 +14,10 @@ Date: 1/31/2019
 Date: 2/6/2019  
 &nbsp; &nbsp; First meeting with scrum master. Explained that I have been studying machine learning and plan to continue doing so. Biggest concern was the lack of customer communication.
 
-Date: 2/18/2019
+Date: 2/18/2019  
 &nbsp; &nbsp; Began working on requirements specifications.
 
-Date: 2/21/2019
+Date: 2/21/2019  
 &nbsp; &nbsp; Completed requirements specifications.
 
 
