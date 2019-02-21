@@ -21,6 +21,6 @@ Date: 2/21/2019
 &nbsp; &nbsp; Completed requirements specifications.
 
 
-Developer Notes Word Count: 265
-Total GCCR Word Count: ~1071
+Developer Notes Word Count: 265  
+Total GCCR Word Count: ~1071  
 Does not include requirements spec
