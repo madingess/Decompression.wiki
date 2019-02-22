@@ -6,7 +6,7 @@ Michael is currently looking for a Summer 2019 Internship and would be happy to 
 
 ## GCCR Word Count
 
-754 (Dev logs only)
+1070 (This page only)
 
 ## Developer's Notes
 
@@ -39,4 +39,10 @@ The limitations I foresee is the ability for pipelining the OCR software with ou
 
 My plan for next week is to compile the project requirements with my team, obtain access the previous teams' github repositories and possibly establish contact with one or two of the old teams' members, familiarize myself with the Microsoft 'Teams' software, and peruse the pertitent research documents recommended by the Lexmark team. The latter goals are dependent on Brian having the time and get-go to setup and send us access to the mentioned information.
 
-### Dev Notebook x/xx
+### Scrum Meeting 2/16
+
+Jeff asked questions such as what we had worked on previously, what we plan to work on, and what possible pitfalls we expect we might encounter. We had met with our client and to get and introduction and gather requirements. We were largely stalled in our project until Brian (the client) provided us with access to the necessary documents (previous github repos, training data, technical papers). But we were still able to review general machine learning techniques during that time.
+
+### Team Meeting 2/18
+
+The meeting lasted slightly more than hour. We met in the second (technically the third) floor of the Science Library on campus. The bit item on the agenda was developing and completing the Project Plan assignment. Tim worked on, wrote, and completed document 1 during the meeting with input from the team. I developed document 3 with input from the team. Siyuan setup the Requirements document during the meeting and filed in some of the content. Nolan had arrived late and left early, because he had forgotten we had a meeting planned and needed to leave early for class; however, he more than made up for this by filling in the vast majority of the Requirements document himself. I've very happy with my team this semester.
