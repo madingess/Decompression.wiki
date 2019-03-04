@@ -26,4 +26,4 @@ We had a group meeting at 2pm at William T. Young Library. Since Tim was sick an
 ### Dev Notebook 3/3
 We met at Woodland Glen III to practice out presentation. After the presentation, people there gave us some feedbacks, and we made some small adjustment on our presentation.
 
-Word Count: 191
+Word Count: 309
