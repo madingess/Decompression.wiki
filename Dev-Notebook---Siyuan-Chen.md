@@ -20,4 +20,10 @@ Received Team invitation from our client - Brain. We can see sample data there, 
 ### Dev Notebook 2/18
 Group meeting. We talked about group essays and split jobs. The meeting lasted about an hour.  
 
+### Dev Notebook 3/2
+We had a group meeting at 2pm at William T. Young Library. Since Tim was sick and he could not attend that meeting, we left a part of architecture assignment to him. Nolan was responsible for High level design, Michael was responsible for Metrics, Tim was responsible for Testing, and I was responsible for Detailed Design. After we finished architecture paperwork, we started to work on our presentation. Nolan made an appointment of Presentation U on March 3th.
+
+### Dev Notebook 3/3
+We met at Woodland Glen III to practice out presentation. After the presentation, people there gave us some feedbacks, and we made some small adjustment on our presentation.
+
 Word Count: 191
