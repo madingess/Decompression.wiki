@@ -6,7 +6,7 @@ Michael is currently looking for a Summer 2019 Internship and would be happy to 
 
 ## GCCR Word Count
 
-1070 (This page only)
+1557 (This page only)
 
 ## Developer's Notes
 
@@ -46,3 +46,15 @@ Jeff asked questions such as what we had worked on previously, what we plan to w
 ### Team Meeting 2/18
 
 The meeting lasted slightly more than hour. We met in the second (technically the third) floor of the Science Library on campus. The bit item on the agenda was developing and completing the Project Plan assignment. Tim worked on, wrote, and completed document 1 during the meeting with input from the team. I developed document 3 with input from the team. Siyuan setup the Requirements document during the meeting and filed in some of the content. Nolan had arrived late and left early, because he had forgotten we had a meeting planned and needed to leave early for class; however, he more than made up for this by filling in the vast majority of the Requirements document himself. I've very happy with my team this semester.
+
+### Scrum Meeting 2/22
+
+During this meeting with Jeff, we discussed what we had done in the two weeks prior, what we hope to complete over the next two weeks, and any worries we had concerning the project so far. I had continued my work with machine learning for another project, which would be useful for our own project too. The team had gained access to our Microsoft Teams communication group with Lexmark. Initially only Tim was able to access the page, but we all gained access soon enough after making the issue known to Brian (the client). This group also features a files section with important information for us to work on our project. Most notable, the files section contained the training data we would use, along with whatever else we developed on our own. The section also contains a number of documents in the field of machine learning related to super-resolution of images which may prove useful to us.
+
+### Team Meeting 3/2
+
+The team met together in a room reserved by ourselves on the first floor of the Willy T. Library. Tim was sick and unable to make it, so the meeting consisted of myself, Siyuan, and Nolan. We first completed the Architecture assignment deliverable, portioning parts while taking input from the group as a whole. Then, using our depictions and information from the architecture assignment document, we developed slides for our architecture presentation which would be two days after (3/4). We were sure to leave a reasonable portion in both the architecture document and slides for Time to complete on his; for this we chose the Testing section, particularly because we were uncertain what to put there. Tim did a great job with it on his own. Lastly, we scheduled a meeting with Presentation U in the Study South for the following day (3/3). This is detailed below.
+
+### Team Meeting 3/3
+
+The team, trudging separately or in pairs through the snow and slush, met at the Study South for our appointment at 4:00 pm. Once fully gathered and after filling out the appropriate paperwork, we were sat down at a table in the corner by a Chelsea Page, one of the employees there. We ran through our presentation together, having previously only gone over who would speak when yet never having fully run through the presentation before (except Siyuan, who seemed to have some notes). The presentation seemed to go very well. Chelsea liked our pace and slides very much. She did advise us to be more concise, considering our overall time was 12 minutes, which is 2 minutes past our maximum allowed time and 5 minutes past our minimum. Afterwards we did revise the slides somewhat to make them more uniform, and we decided that I would give the conclusion rather than Tim in an effort to evenly distribute the amount of speaking given by each team member.
