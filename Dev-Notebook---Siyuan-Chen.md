@@ -1,6 +1,6 @@
 ## # Developer's Notes
 
-### ## Client First Meeting 1/29
+### Client First Meeting 1/29
 ...
 
 ### Dev Notebook 1/30 (In place of Scrum Meeting – Snow Day)
@@ -25,5 +25,8 @@ We had a group meeting at 2pm at William T. Young Library. Since Tim was sick an
 
 ### Dev Notebook 3/3
 We met at Woodland Glen III to practice out presentation. After the presentation, people there gave us some feedbacks, and we made some small adjustment on our presentation.
+
+### Dev Notebook 3/20
+We met at Science Library to start our first meeting after Spring break.
 
 Word Count: 309
