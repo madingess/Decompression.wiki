@@ -27,6 +27,6 @@ We had a group meeting at 2pm at William T. Young Library. Since Tim was sick an
 We met at Woodland Glen III to practice out presentation. After the presentation, people there gave us some feedbacks, and we made some small adjustment on our presentation.
 
 ### Dev Notebook 3/20
-We met at Science Library to start our first meeting after Spring break.
+We met at Science Library to start our first meeting after Spring break. We briefly talked about the process of our project and we were going to schedule the next meeting with Brain from Lexmark. The main thing we were doing during meeting time is searching existing sources which we could get useful information from, including OCR machine learning model in python and super-resolution machine learning model in python. We just pasted the links we find that we thought they were useful in our Wiki page. Before the end of this meeting, we scheduled to meet again during class time on Friday. We should find all useful information online by Friday so that we could discuss on Friday.
 
 Word Count: 309
