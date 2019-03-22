@@ -30,6 +30,9 @@ We met at Woodland Glen III to practice out presentation. After the presentation
 We had a stand-up meeting with Jeff. Tim forgot to change time on his laptop so he missed that meeting. What I had done for last week is finished the detail design part for architecture assignment. My team's plan for this week is starting coding for our project.
 
 ### Dev Notebook 3/20
-We met at Science Library to start our first meeting after Spring break. We briefly talked about the process of our project and we were going to schedule the next meeting with Brain from Lexmark. The main thing we were doing during meeting time is searching existing sources which we could get useful information from, including OCR machine learning model in python and super-resolution machine learning model in python. We just pasted the links we find that we thought they were useful in our Wiki page. Before the end of this meeting, we scheduled to meet again during class time on Friday. We should find all useful information online by Friday so that we could discuss on Friday.
+We met at The Science Library to start our first meeting after Spring break. We briefly talked about the process of our project and we were going to schedule the next meeting with Brain from Lexmark. The main thing we were doing during meeting time is searching existing sources which we could get useful information from, including OCR machine learning model in python and super-resolution machine learning model in python. We just pasted the links we find that we thought they were useful in our Wiki page. Before the end of this meeting, we scheduled to meet again during class time on Friday. We should find all useful information online by Friday so that we could discuss on Friday.
+
+### Dev Notebook 3/22
+We met at The Science Library as scheduled. 
 
 Word Count: 309
