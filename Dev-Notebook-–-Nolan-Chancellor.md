@@ -12,7 +12,7 @@ Date: 1/31/2019
 &nbsp; &nbsp; Started studying machine learning online with the hopes of being finished before spring break.  
 
 Date: 2/6/2019  
-&nbsp; &nbsp; First meeting with scrum master. Explained that I have been studying machine learning and plan to continue doing so. Biggest concern was the lack of customer communication.
+&nbsp; &nbsp; First meeting with scrum master. Most of us explained that we had been studying machine learning and plan to continue doing so. My biggest concern was the lack of customer communication.
 
 Date: 2/13/2019  
 &nbsp; &nbsp; Microsoft Teams set up for communicating with customer and exchanging files.
@@ -22,6 +22,12 @@ Date: 2/18/2019
 
 Date: 2/21/2019  
 &nbsp; &nbsp; Completed requirements specifications.
+
+Date: 2/22/2019
+&nbsp; &nbsp; Scrum Meeting with Jeff. We discussed our progress in the past week and our plans for the next. Most of the progress and plans from each member were about learning machine learning. We also discussed that we spent some time completing the requirements specifications. We got set up with a Microsoft Teams group from Brian, which contained many of the files given to us from our initial meeting, as well as the training data for the project. My biggest concern at this point in time is simply completing my studying of machine learning.
+
+Date: 3/2/2019
+&nbsp; &nbsp; Team meeting. We completed the architecture assignment and created a 
 
 
 Developer Notes Word Count: 280  
