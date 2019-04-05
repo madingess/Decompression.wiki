@@ -35,4 +35,4 @@ We met at The Science Library to start our first meeting after Spring break. We 
 ### Dev Notebook 3/22
 We met at The Science Library as scheduled. 
 
-Word Count: 309
+Word Count: 512
