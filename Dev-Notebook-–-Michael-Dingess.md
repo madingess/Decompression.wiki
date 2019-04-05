@@ -6,7 +6,7 @@ Michael is currently looking for a Summer 2019 Internship and would be happy to 
 
 ## GCCR Word Count
 
-1557 (This page only)
+1893 (This page only)
 
 ## Developer's Notes
 
@@ -58,3 +58,26 @@ The team met together in a room reserved by ourselves on the first floor of the 
 ### Team Meeting 3/3
 
 The team, trudging separately or in pairs through the snow and slush, met at the Study South for our appointment at 4:00 pm. Once fully gathered and after filling out the appropriate paperwork, we were sat down at a table in the corner by a Chelsea Page, one of the employees there. We ran through our presentation together, having previously only gone over who would speak when yet never having fully run through the presentation before (except Siyuan, who seemed to have some notes). The presentation seemed to go very well. Chelsea liked our pace and slides very much. She did advise us to be more concise, considering our overall time was 12 minutes, which is 2 minutes past our maximum allowed time and 5 minutes past our minimum. Afterwards we did revise the slides somewhat to make them more uniform, and we decided that I would give the conclusion rather than Tim in an effort to evenly distribute the amount of speaking given by each team member.
+
+### Scrum Meeting 3/18
+
+We met with Jeff as a team. Our previous work involved the architecture assignment, for which I had done the metrics, schedule, and pieces of the detailed design. Our plan next was to begin coding for the project.
+
+### Team Meeting 3/20
+
+We met for an hour in the 3rd floor of the science library as a group. We first did some research on existing OCR and super-resolution machine learning models, primarily to determine how existing models design their error metrics for the two models, particularly super-resolution (which still eludes me). Not much was found on the front of super-resolution, though it did become clear how an OCR error metric could be defined. We continued looking for models which we may be able to use for our project without extensive hacking. The most promising models were place in the "Links to Consider" page of the wiki.
+
+### Team Meeting 3/22
+
+We developed the basic outline for the project code. I threw together a command-line functionality for calling the project, specifying input, output, and model types. This much works swimmingly. We are now hoping to find an existing super-resolution (or OCR) model to then call from within this framework with the given input.
+
+### Scrum Meeting 3/29
+
+We met with Jeff as a team to discuss the progress of our project. He briefed us on the upcoming coding assignment and presentation. We told him what he had done the past week, setting up the framework and trying to find working models to plug into our project. He recommended that we find one soon or, if unable to find a  working model, to scratch the idea and instead start coding our own model.
+
+### Scrum Meeting 4/3
+
+We had another scrum meeting after the weekend. We hadn't met between the two scrum meetings, so there was little to discuss. We did have somewhat more information on the models we had been exploring which we were able to share with Jeff.
+
+### Team Meeting 4/5
+
