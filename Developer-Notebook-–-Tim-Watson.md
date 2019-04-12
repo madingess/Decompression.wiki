@@ -35,3 +35,5 @@ This notebook will contain partner meeting notes, scrum meeting notes, and proje
 ### 4/3/19 - Scrum Meeting with Mr. Jeff Chartos, CS499 instructor:
 
 ### 4/5/19 - Team Meeting with Nolan Chancellor, Siyuan Chen, and Michael Dingess:
+
+### 4/10/19 - Scrum Meeting with Mr. Jeff Chartos, CS499 instructor:
