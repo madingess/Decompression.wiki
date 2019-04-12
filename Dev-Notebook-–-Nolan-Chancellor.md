@@ -18,7 +18,7 @@ Date: 2/13/2019
 &nbsp; &nbsp; Microsoft Teams set up for communicating with customer and exchanging files.
 
 Date: 2/18/2019  
-&nbsp; &nbsp; Began working on requirements specifications.
+&nbsp; &nbsp; Team meeting. Began working on requirements specifications. Distributed parts of the assignment to members of the team for them to complete.
 
 Date: 2/21/2019  
 &nbsp; &nbsp; Completed requirements specifications.
@@ -27,9 +27,44 @@ Date: 2/22/2019
 &nbsp; &nbsp; Scrum Meeting with Jeff. We discussed our progress in the past week and our plans for the next. Most of the progress and plans from each member were about learning machine learning. We also discussed that we spent some time completing the requirements specifications. We got set up with a Microsoft Teams group from Brian, which contained many of the files given to us from our initial meeting, as well as the training data for the project. My biggest concern at this point in time is simply completing my studying of machine learning.
 
 Date: 3/2/2019
-&nbsp; &nbsp; Team meeting. We completed the architecture assignment and created a 
+&nbsp; &nbsp; Team meeting. We completed the architecture assignment and created a presentation that we would present to class the following week. The meeting was held for over an hour, enough to to ensure the architecture document was completed, after which we left to complete the presentation on our own time.
+
+Date: 3/3/2019
+&nbsp; &nbsp; Team meeting. We met at PresentationU to prepare ourselves for and as a requirement of our architecture assignment presentation the following day. The feedback we were given was mostly positive, leaving us feeling confident about the presentation.
+
+Date: 3/4/2019
+&nbsp; &nbsp; Architecture assignment presentation. We presented the architecture of our project that we had finished on 3/2 to the class.
+
+Date: 3/11/2019 - 3/15/2019
+&nbsp; &nbsp; Spring break. Much of the work on the project was finishing learning about machine learning. By the end of the week, I felt comfortable enough in machine learning for the project.
+
+Date: 3/18/2019
+&nbsp; &nbsp; Scrum meeting. We explained that we had finished working on the architecture assignment and presentation as well as presented it, and that we planned to begin researching our options for open-source, prepackaged machine learning models that we could use for our project, as well as implement the basic structure of our project, which included accepting an image as a command line argument.
+
+Date: 3/20/2019
+&nbsp; &nbsp; Team Meeting. We began researching OCR and super-resolution models online in the hopes of finding an open-source program that we could use as a starting point. We discussed how we should prioritize one model to ensure that something was working before the deadline and we believed the OCR model to be a better priority, due to the obvious way we could use it as an error metric when training our data.
+&nbsp; &nbsp; Later, we had finished the basic framework for our project, what remained was finding a good prepackaged machine learning model, retraining it, and putting a call to it in our program.
+
+Date 3/29/2019
+&nbsp; &nbsp; Scrum meeting. Jeff reminded us of the upcoming coding assignment and presentation. We explained that we had finished setting up the framework for our project as well began searching for any promising machine learning models that we could use in our project. We had hoped to had settled on a specific model to use within the next week so we could begin retraining it for our purposes.
+
+Date 4/3/2019
+&nbsp; &nbsp; Scrum meeting. Since we hadn't met since the last scrum meeting, we had little to discuss. We had not done much to progress the project over the weekend and much of our responses were similar to the last scrum meeting.
+
+Date 4/5/2019
+&nbsp; &nbsp; Team meeting. We spent this time concluding much of our research and ultimately decided on a single model that we would try to work on retraining individually.
+
+Date 4/10/2019
+&nbsp; &nbsp; We finished retraining the model and found it to have quite good, but not amazing results. We took some time to perform unit and acceptance testing on the retrained model and while we were able to increase the quality of images we gave to it, but we were unable to completely remove jpeg artifacts. Due to the coding assignment deadline coming in two days, we determined that our best option was to use the retrained model as it is so we could implement it in our project quickly and complete the necessary coding assignment documents.
+&nbsp; &nbsp; Scrum meeting. We explained that we had spent the last week retraining the model we chose and had just finished it. We planned to implement the model in our code to complete the basic part of our project and write the coding assignment document and presentation.
+&nbsp; &nbsp; Later, we completed the implementation of the open-source model into our project and performed integration, acceptance, and system testing.
+
+Date 4/11/2019
+&nbsp; &nbsp; We began and completed the coding assignment document.
 
 
-Developer Notes Word Count: 280  
-Total GCCR Word Count: ~1086  
-Does not include requirements spec
+Developer Notes Word Count: 1085
+GCCR Word Count from mid term grade: 2711
+Architecture Assignment and presentation: 265 (maybe included in mid term word count)
+Coding Assignment Doc: 277  
+Total GCCR Word Count: 4073
