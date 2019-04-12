@@ -6,7 +6,7 @@ Michael is currently looking for a Summer 2019 Internship and would be happy to 
 
 ## GCCR Word Count
 
-1893 (This page only)
+2260 (This page only)
 
 ## Developer's Notes
 
@@ -81,7 +81,12 @@ We had another scrum meeting after the weekend. We hadn't met between the two sc
 
 ### Team Meeting 4/5
 
+We met as a team to continue working on finding a functional model. Here, we were successful. We selected a model called neural-enhance, which is certified under the GNU Affero General Public License v3.0. (*See https://github.com/alexjc/neural-enhance file LICENSE for more detail.*) The license allows usage of the project for personal and commercial. The algorithm worked okay for the 'repair' functionality using their pretrained model, which performed no super-resolution but instead tried to improve the quality of the picture alone. This pretrained model was trained on celebrity facial images, so it didn't work too great on our pdf images, but it showed promise. We began making arrangements to train the model on our data.
 
+### Scrum Meeting 4/10
 
-### Scrum Meeting 4/5
+I trained the model on my personal laptop, which took about three days in total. :(  I had attempted to get the algorithm working on both my desktop PC and my university virtual machine--neither were successful. It was not until after the model was trained and the project packaged together that I discovered a way to reliably replicate installation--the method being that the python 3.6 environment on my laptop, which was the key component to storing the dependencies, could not be replicated using the installation instructions; the reason for this still eludes me; fortunately, it is successful if you simply copy the environment folder, so it has now been included in the github repo. 
 
+The model was trained on jpg images of the pdf, and was selected to provide 4x super-resolution. This also some performs some image enhancement. It seems work brilliantly well at super-resolution. When zoomed in, the parts are comparable in quality to the scanned and compressed image, but when zoomed out it looks much better. Oddly, the model introduces some red tinting to the pages; however, after grayscaling using an image editor, the output looks incredible! 
+
+We reported our success to Jeff and our plans to implement the model within our own code. He advised us on logistical items such as including testing metrics in our coding assignment and organizing with the other Lexmark team for a final presentation date. Our worries were diminished at this point, now that we had a functioning super-resolution model.
