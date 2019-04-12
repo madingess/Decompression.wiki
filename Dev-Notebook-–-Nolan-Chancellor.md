@@ -42,7 +42,7 @@ Date: 3/18/2019
 &nbsp; &nbsp; Scrum meeting. We explained that we had finished working on the architecture assignment and presentation as well as presented it, and that we planned to begin researching our options for open-source, prepackaged machine learning models that we could use for our project, as well as implement the basic structure of our project, which included accepting an image as a command line argument.
 
 Date: 3/20/2019
-&nbsp; &nbsp; Team Meeting. We began researching OCR and super-resolution models online in the hopes of finding an open-source program that we could use as a starting point. We discussed how we should prioritize one model to ensure that something was working before the deadline and we believed the OCR model to be a better priority, due to the obvious way we could use it as an error metric when training our data.
+&nbsp; &nbsp; Team Meeting. We began researching OCR and super-resolution models online in the hopes of finding an open-source program that we could use as a starting point. We discussed how we should prioritize one model to ensure that something was working before the deadline and we believed the OCR model to be a better priority, due to the obvious way we could use it as an error metric when training our data.  
 &nbsp; &nbsp; Later, we had finished the basic framework for our project, what remained was finding a good prepackaged machine learning model, retraining it, and putting a call to it in our program.
 
 Date 3/29/2019  
@@ -55,8 +55,8 @@ Date 4/5/2019
 &nbsp; &nbsp; Team meeting. We spent this time concluding much of our research and ultimately decided on a single model that we would try to work on retraining individually.
 
 Date 4/10/2019  
-&nbsp; &nbsp; We finished retraining the model and found it to have quite good, but not amazing results. We took some time to perform unit and acceptance testing on the retrained model and while we were able to increase the quality of images we gave to it, but we were unable to completely remove jpeg artifacts. Due to the coding assignment deadline coming in two days, we determined that our best option was to use the retrained model as it is so we could implement it in our project quickly and complete the necessary coding assignment documents.
-&nbsp; &nbsp; Scrum meeting. We explained that we had spent the last week retraining the model we chose and had just finished it. We planned to implement the model in our code to complete the basic part of our project and write the coding assignment document and presentation.
+&nbsp; &nbsp; We finished retraining the model and found it to have quite good, but not amazing results. We took some time to perform unit and acceptance testing on the retrained model and while we were able to increase the quality of images we gave to it, but we were unable to completely remove jpeg artifacts. Due to the coding assignment deadline coming in two days, we determined that our best option was to use the retrained model as it is so we could implement it in our project quickly and complete the necessary coding assignment documents.  
+&nbsp; &nbsp; Scrum meeting. We explained that we had spent the last week retraining the model we chose and had just finished it. We planned to implement the model in our code to complete the basic part of our project and write the coding assignment document and presentation.  
 &nbsp; &nbsp; Later, we completed the implementation of the open-source model into our project and performed integration, acceptance, and system testing.
 
 Date 4/11/2019  
