@@ -41,7 +41,7 @@ Date: 3/11/2019 - 3/15/2019
 Date: 3/18/2019  
 &nbsp; &nbsp; Scrum meeting. We explained that we had finished working on the architecture assignment and presentation as well as presented it, and that we planned to begin researching our options for open-source, prepackaged machine learning models that we could use for our project, as well as implement the basic structure of our project, which included accepting an image as a command line argument.
 
-Date: 3/20/2019
+Date: 3/20/2019  
 &nbsp; &nbsp; Team Meeting. We began researching OCR and super-resolution models online in the hopes of finding an open-source program that we could use as a starting point. We discussed how we should prioritize one model to ensure that something was working before the deadline and we believed the OCR model to be a better priority, due to the obvious way we could use it as an error metric when training our data.  
 &nbsp; &nbsp; Later, we had finished the basic framework for our project, what remained was finding a good prepackaged machine learning model, retraining it, and putting a call to it in our program.
 
