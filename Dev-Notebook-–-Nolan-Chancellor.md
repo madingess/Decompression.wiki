@@ -63,8 +63,8 @@ Date 4/11/2019
 &nbsp; &nbsp; We began and completed the coding assignment document.
 
 
-Developer Notes Word Count: 1085
-GCCR Word Count from mid term grade: 2711
-Architecture Assignment and presentation: 265 (maybe included in mid term word count)
+Developer Notes Word Count: 1085  
+GCCR Word Count from mid term grade: 2711  
+Architecture Assignment and presentation: 265 (maybe included in mid term word count)  
 Coding Assignment Doc: 277  
 Total GCCR Word Count: 4073
