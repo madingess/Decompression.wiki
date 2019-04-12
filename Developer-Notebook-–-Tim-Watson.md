@@ -4,7 +4,7 @@ This notebook will contain partner meeting notes, scrum meeting notes, and proje
 
 * **GCCR Word Count for this Notebook:** 195
 
-* **Non-Notebook GCCR Word Count:** 2,102
+* **Non-Notebook GCCR Word Count:** 2,406
 
 ### 1/29/19 - Meeting with Dr. Brian Cooper, project partner at Lexmark:
 
