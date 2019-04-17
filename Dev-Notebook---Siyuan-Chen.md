@@ -38,4 +38,10 @@ We met at The Science Library as scheduled.
 ### Dev Notebook April 4th 2019: Team Meeting with Nolan Chancellor, Tim Watson, and Michael Dingess
 We met at The Science Library to talk about our current codes for our project.
 
-Word Count: 512
+### Dev Notebook April 14th 2019: Team Meeting with Tim Watson, and Michael Dingess
+We met at the basement of William Young T. Library to work on our Coding Assignment Presentation. Since Nolan was sick, he could not come to our meeting at that time. I created the slides and we edited it based on what we were working on and implemented. We left the part of metrics to Nolan so that he would have a part to work on and to speak during presentation.
+
+### Dev Notebook April 16th 2019: Presentation Practice with Nolan Chancellor, Tim Watson, and Michael Dingess
+We Met at the basement of William Young T. Library to practice our presentation. We used projector which is much more professional than last time. We did not really organize our presentation before so that only me and Tim knew what we were responsible to talk about. Michael would do introduction and demo video. Nolan did not know he should talk about conclusion so he was not really fluent at that slide. 
+
+Word Count: 842
