@@ -2,7 +2,7 @@
 
 This notebook will contain partner meeting notes, scrum meeting notes, and project change notes for Tim Watson's portion of the Team 11 - CS499 project 'Restoration of Compressed Images' in conjunction with Lexmark.
 
-* **GCCR Word Count for this Notebook:** 557
+* **GCCR Word Count for this Notebook:** 1,167
 
 * **Non-Notebook GCCR Word Count:** 2,454
 
