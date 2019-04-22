@@ -67,10 +67,10 @@ We had a stand-up meeting with Jeff. Tim forgot to change time on his laptop so 
 We met at The Science Library to start our first meeting after Spring break. We briefly talked about the process of our project and we were going to schedule the next meeting with Brain from Lexmark. The main thing we were doing during meeting time is searching existing sources which we could get useful information from, including OCR machine learning model in python and super-resolution machine learning model in python. We just pasted the links we find that we thought they were useful in our Wiki page. Before the end of this meeting, we scheduled to meet again during class time on Friday. We should find all useful information online by Friday so that we could discuss on Friday.
 
 ### Dev Notebook March 22nd 2019: Team Meeting with Nolan Chancellor, Tim Watson, and Michael Dingess
-We met at The Science Library as scheduled. 
+We met at The Science Library as scheduled. We checked the useful information we found online and tried to download them and see whether we can run them in our own laptop. Michael could download and successful run super resolution prepackaged machine learning model on his Linux environment laptop. But he also met some tricks need to be figured out when he back home.
 
 ### Dev Notebook April 4th 2019: Team Meeting with Nolan Chancellor, Tim Watson, and Michael Dingess
-We met at The Science Library to talk about our current codes for our project.
+We met at The Science Library to talk about our current codes for our project. We have already gotten prepackaged super resolution machine learning model. What we need to do next is use training data to train out super resolution machine learning model.
 
 ### Dev Notebook April 14th 2019: Team Meeting with Tim Watson, and Michael Dingess
 We met at the basement of William Young T. Library to work on our Coding Assignment Presentation. Since Nolan was sick, he could not come to our meeting at that time. I created the slides and we edited it based on what we were working on and implemented. We left the part of metrics to Nolan so that he would have a part to work on and to speak during presentation.
