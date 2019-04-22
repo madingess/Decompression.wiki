@@ -1,6 +1,19 @@
 ## # Developer's Notes
 
 ### Client First Meeting January 29th 2019: Meeting with Dr. Brian Cooper, project partner at Lexmark, with Nolan Chancellor, Tim Watson, and Michael Dingess
+We contacted with Brian Cooper (the client) and made an appointment with him to talk about our incoming project. Finally, we setup a meeting time at Lexmark on January 29th at 2pm. 
+
+Tim picked me up after I finished my class and we drove to Lexmark. Nolan did not have class at that time so he decided to drive there by himself. Brain sent Tim a map to lead us to the correct building. After waiting a short time in a lobby, Brain came to see us and led us to a meeting rook where we met two other Lexmark employees there. 
+
+Brain introduced the project again and his colleagues also talked about this project and how they want to use this application. We had a Q&A part. We talked about whether any group took this project last semester. They told us there were two groups took this project. One of them just finished user interface section. The other one focused on machine learning aspect without GUI. Both of them did not make any great outputs. We asked if we could look at their codes somewhere so that we may absorb some good ideas from theirs and we may finish this project based on their process. Brain told us they uploaded their codes on Github and he could find the links and send to us. Since two groups did not finish this project at all, Brain said we could use any open sourced codes online to help us finish this project.
+
+During conversation, we realized that it would be a very slow process to use machine learning model to work on the whole page of image, and it would better if we partition the image into small sections so that it could save a lot of time. Also, Brain did not really care about user interface. We could use makefile or some other ways to execute the application. They were more interested on functionality than outlook.
+
+Brain provided us some files were used as trained data. And gave of some tips. First, we don't have to work on color scanning. Second, Our goal is to use OCR optimizing machine learning model to enhance the text in the scanned images. Third, Training data would be office documents that were printed, scanned and compressed. What we need to do is improve the compressed images. Fourth, we may be limited on training data. Last but not least, our client preferred to meet with us if necessary.
+
+Brain said if we have any questions, we can contact him via Microsoft Team but he had to invite us first so that we could use it to contact him. Furthermore, we will be provided training data as well as some papers may be helpful.
+
+The meeting lasted about an hour, since some other groups in Lexmark need to use this meeting room.
 
 ### Dev Notebook January 30th 2019 (In place of Scrum Meeting – Snow Day)
 We have met our client and talked about our project briefly.
