@@ -84,7 +84,7 @@ Date: 4/26/2019
 &nbsp; &nbsp; Our project will be officially considered complete, regardless of the state of its actual completion.
 
 
-Developer Notes Word Count: 1650  
+Developer Notes Word Count: 1594  
 GCCR Word Count from mid term grade: 2711  
 Coding Assignment Doc: 277  
-Total GCCR Word Count: 4244
+Total GCCR Word Count: 4582
