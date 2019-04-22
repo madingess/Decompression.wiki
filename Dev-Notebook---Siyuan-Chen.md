@@ -86,4 +86,4 @@ The tip for our application is running version of Python must be 3.x.
 ### Dev Notebook April 16th 2019: Presentation Practice in Presentation U with Nolan Chancellor, Tim Watson, and Michael Dingess
 We Met at the basement of William Young T. Library to practice our presentation. We used projector which is much more professional than last time. We did not really organize our presentation before so that only me and Tim knew what we were responsible to talk about. Michael would do introduction and demo video. Nolan did not know he should talk about conclusion so he was not really fluent at that slide. 
 
-Word Count: 842
+Word Count: 2080
