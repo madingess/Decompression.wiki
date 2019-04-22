@@ -40,12 +40,15 @@ Our team met for about an hour of the third floor of the Science Library. We met
 Jeff asked each of us questions that followed the typical Scrum meeting format of: what did we work on last week, what are we working on this week, and if we had any concerns about the project going forward. I'm beginning to see a motif to these meetings. Our team told Jeff about the slow start to communication with Brian and his team. I finally have access to the Teams channel, but none of my other team members have been able to access it at this point. Despite that our team has been working well together and we all seem to enjoy working together. I'm glad that despite Michael and I already being good friends hasn't hindered us from getting along with Nolan and Siyuan who are great partners so far.
 
 ### 3/2/19 - Team Meeting with Nolan Chancellor, Siyuan Chen, and Michael Dingess:
+The team met together at the William T. Young Library this afternoon, but I was not able to make it there due to illness. I was worried at first that I would not be able to meet the requirements of the Architecture assignment that the team left for me to do, but I found that I was able to work on it and finish my portion (the testing section, which was the most tricky part) more quickly and easily than I expected. Using our work on the Architecture document, the team made slides for the Architecture presentation on 3/4/19. 
 
 
 ### 3/3/19 - Team Meeting with Nolan Chancellor, Siyuan Chen, and Michael Dingess:
+Our team met at the Study South to go over our Architecture presentation. Chelsea, who we worked with, was very nice and made good suggestions for improving our oration but wasn't very helpful with the presentation itself.
 
 
 ### 3/18/19 - Scrum Meeting with Mr. Jeff Chartos, CS499 instructor:
+Jeff asked each of us the typical Scrum meeting questions: what did we work on last week, what are we working on this week, and if we had any concerns about the project going forward. We spoke about the architecture assignment and presentation and continued to express our worries about the lack of communication with Brian. I'm personally worried that our team will not be able to meet our goals without better direction.
 
 ### 3/20/19 - Team Meeting with Nolan Chancellor, Siyuan Chen, and Michael Dingess:
 
