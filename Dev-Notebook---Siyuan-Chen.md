@@ -21,12 +21,12 @@ We have met our client and talked about our project briefly.
 Next week, I would plan to get familiar with projects which were done by two teams from last semester to get some useful information and try to find a good spot to start our project. Also, attempt to learn to use Microsoft 'Teams' software. Moreover, get in touch with our client.
 
 ### Dev Notebook February 1st 2019: Preparation for team project
-Started watching online video to study machine learning since I think I could learn quicker by video than books. However, I also have a machine learning book in electronic version, and probably I will talk a look too.
+Started watching online video to study machine learning since I think I could learn quicker by video than books. However, I also have a machine learning book in electronic version, and probably I will take a look too. Machine learning would be the biggest problem in our team since out Michael had finished machine learning class and none of other three. So that we need to work on study machine learning first.
 
 ### Dev Notebook February 6th 2019: Scrum meeting with Mr. Jeff Chartos, CS499 instructor, with Nolan Chancellor, Tim Watson, and Michael Dingess
-Scrum meeting with our CS499 instructor. Talked about our process of project and what problem we were facing. Keep going to study machine learning.
+Scrum meeting with our CS499 instructor. Talked about our process of project and what problem we were facing. What I had done for last week is studying machine learning by watching videos. The plan for this week is keeping going to study machine learning.
 
-### Dev Notebook February 13th 2019: Contact with Client
+### Dev Notebook February 13th 2019: Contact with our client - Brain
 Received Team invitation from our client - Brain. We can see sample data there, but we still did not see any code there. He also provides some useful sources which were found by teams in last semester, and we are going to look through them and find some help.
 
 ### Dev Notebook February 18th 2019: Team Meeting with Nolan Chancellor, Tim Watson, and Michael Dingess
@@ -34,6 +34,22 @@ Group meeting. We talked about group essays and split jobs. The meeting lasted a
 
 ### Dev Notebook March 2nd 2019: Team Meeting with Nolan Chancellor, Tim Watson, and Michael Dingess
 We had a group meeting at 2pm at William T. Young Library. Since Tim was sick and he could not attend that meeting, we left a part of architecture assignment to him. Nolan was responsible for High level design, Michael was responsible for Metrics, Tim was responsible for Testing, and I was responsible for Detailed Design. After we finished architecture paperwork, we started to work on our presentation. Nolan made an appointment of Presentation U on March 3th.
+
+I was doing detailed Design. Our system would implement the following methods: The system itself, the main method, which calls the image preprocessing method and passes the feature data to the appropriate machine learning model.
+
+The image preprocessor, which, given an input compressed image, partitions the image into sections and returns the image features of each section to the main method.
+
+The OCR-optimizing machine learning model, which runs prepackaged machine learning models with hand-tuned hyperparameters to improve the OCR accuracy of the image, as determined by the OCR error metric estimation method.
+
+The OCR error metric estimation, which estimates the error in the output of the OCR program on a given image, relative to the absolute OCR of the true uncompressed image.
+
+The super-resolution machine learning model, which runs prepackaged machine learning models with hand-tuned hyperparameters to improve the overall resolution of the image, as determined by the super-resolution error metric estimation method.
+
+The super-resolution error metric estimation, which estimates the error in the output of the super-resolution machine learning model on a given image, relative to the true absolute uncompressed image.
+
+For our User interface design, the client expressed a disinterest in an alluring graphical user interface for the program, stating that the restoration functionality far surpassing usability in priority. Because of this, the program will likely be invoked via command line interface with flags for specifying options.
+
+
 
 ### Dev Notebook March 3rd 2019 Presentation Practice in Presentation U with Nolan Chancellor, Tim Watson, and Michael Dingess
 We met at Woodland Glen III to practice out presentation. It was a table presentation without projector so that it looks not really professional and I even did not feel anxious or nervous. After the presentation, people there gave us some feedbacks, and we made some small adjustments on our presentation.
