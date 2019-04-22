@@ -2,12 +2,11 @@
 
 This notebook will contain partner meeting notes, scrum meeting notes, and project change notes for Tim Watson's portion of the Team 11 - CS499 project 'Restoration of Compressed Images' in conjunction with Lexmark.
 
-* **GCCR Word Count for this Notebook:** 1,167
+* **GCCR Word Count for this Notebook:** 1,677
 
-* **Non-Notebook GCCR Word Count:** 2,454
+* **Non-Notebook GCCR Word Count:** ~3,100
 
-* **Total GCCR Word Count:** 3,302
- Need ~1,200 words in Notebook
+* **Total GCCR Word Count:** ~4,777
 
 ### 1/29/19 - Meeting with Dr. Brian Cooper, project partner at Lexmark:
 
@@ -51,15 +50,21 @@ Our team met at the Study South to go over our Architecture presentation. Chelse
 Jeff asked each of us the typical Scrum meeting questions: what did we work on last week, what are we working on this week, and if we had any concerns about the project going forward. We spoke about the architecture assignment and presentation and continued to express our worries about the lack of communication with Brian. I'm personally worried that our team will not be able to meet our goals without better direction.
 
 ### 3/20/19 - Team Meeting with Nolan Chancellor, Siyuan Chen, and Michael Dingess:
-
+Our team met to discuss our individual findings for both super-resolution and OCR algorithms. Nolan and Michael have been researching OCR open source softwares while Siyuan and I have been researching super resolution algorithms. We have all found some promising github repositories and will continue to work toward finalizing the open source software we will be working with.
 
 ### 3/22/19 - Team Meeting with Nolan Chancellor, Siyuan Chen, and Michael Dingess:
-
+Our team worked on the development of a coding plan for the project. Michael and I (90% Michael) worked on and finished the basic command line interface that the program will use as an interaction shell with the open source software we pipeline in.
 
 ### 3/29/19 - Scrum Meeting with M. Jeff Chartos, CS499 instructor:
+Jeff asked each of us the typical Scrum meeting questions: what did we work on last week, what are we working on this week, and if we had any concerns about the project going forward. Jeff also briefed our team on the upcoming assignments and due dates. He suggested that we settle on the software that we would like to use soon so that we can formally start coding.
 
 ### 4/3/19 - Scrum Meeting with Mr. Jeff Chartos, CS499 instructor:
+Jeff asked each of us the typical Scrum meeting questions: what did we work on last week, what are we working on this week, and if we had any concerns about the project going forward. Our team had very little so talk about as we had all been very busy with midterms and other class projects. We also voiced our continued concerns with communication with Lexmark.
 
 ### 4/5/19 - Team Meeting with Nolan Chancellor, Siyuan Chen, and Michael Dingess:
+Our team met to finalize our plan for the functional model of our project. We have made two significant decisions on the project as a whole. First we decided that we will not be working on OCR as our skills and time remaining are not conducive to working on it. Instead the team will be focusing its efforts on producing a functional super resolution machine learning model. Second we have selected Neural Enhance as our open source software of choice to work with. Michael has been working hard on figuring it out and preparing for training it on images of text rather than picture images.
 
 ### 4/10/19 - Scrum Meeting with Mr. Jeff Chartos, CS499 instructor:
+Jeff asked each of us the typical Scrum meeting questions: what did we work on last week, what are we working on this week, and if we had any concerns about the project going forward. We told Jeff of our progress with Neural Enhance and of Michael's work to train it (it took three days!). There have been some issues with the training process, but overall the model seems to be working well with our pdf images. The only major defect comes with the color of the output image. For some reason the pages are slightly brown-red, but when run through a grey scaling program it looks very good. Near the same quality, except for some minor artifacting, and at 4 times the resolution. 
+
+Our next step is to work on getting the program to run on other machines that are more powerful. We are going to attempt to run it on my laptop which has a moderately powerful GPU to use and could extremely increase our efficiency. 
