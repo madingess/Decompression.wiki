@@ -85,6 +85,4 @@ Date: 4/26/2019
 
 
 Developer Notes Word Count: 1594  
-GCCR Word Count from mid term grade: 2711  
-Coding Assignment Doc: 277  
-Total GCCR Word Count: 4582
+GCCR Word Count from mid term grade: 2711
