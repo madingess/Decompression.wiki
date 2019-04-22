@@ -32,6 +32,12 @@ Received Team invitation from our client - Brain. We can see sample data there, 
 ### Dev Notebook February 18th 2019: Team Meeting with Nolan Chancellor, Tim Watson, and Michael Dingess
 Group meeting. We talked about group essays and split jobs. The meeting lasted about an hour.  
 
+What I did is third section of requirements.
+
+Our application should able to export a new file. After the user run the program, the program should export a new file which contains contents from the imported file after being operated on by decompression algorithm. The new file should be in a format easily editable by the users, such as .txt or .docx.
+
+In conclusion, our system will include a stable and functional application which allows users to invoke the software via commands in terminal, that then runs the decompression software (and potentially the OCR application), and finally returns the finished work as a newly created file which is readable and editable by the users.
+
 ### Dev Notebook March 2nd 2019: Team Meeting with Nolan Chancellor, Tim Watson, and Michael Dingess
 We had a group meeting at 2pm at William T. Young Library. Since Tim was sick and he could not attend that meeting, we left a part of architecture assignment to him. Nolan was responsible for High level design, Michael was responsible for Metrics, Tim was responsible for Testing, and I was responsible for Detailed Design. After we finished architecture paperwork, we started to work on our presentation. Nolan made an appointment of Presentation U on March 3th.
 
