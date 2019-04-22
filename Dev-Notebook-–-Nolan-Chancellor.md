@@ -71,7 +71,7 @@ Date: 4/14/2019
 Date: 4/16/2019  
 &nbsp; &nbsp; We met at PresentationU to practice our presentation for the class for the coding assignment. We were given some useful advice that included the removal of a somewhat redundant slide as well as adding more content to a couple slides so they didn't appear as empty. Otherwise, our reviewer said we gave the presentation very well.
 
-Date: 4/17/2019
+Date: 4/17/2019  
 &nbsp; &nbsp; We gave our coding assignment presentation to the class. This is not the presentation we would give for our customer.
 
 Date: 4/23/2019  
@@ -84,7 +84,7 @@ Date: 4/26/2019
 &nbsp; &nbsp; Our project will be officially considered complete, regardless of the state of its actual completion.
 
 
-Developer Notes Word Count: 1514  
+Developer Notes Word Count: 1650  
 GCCR Word Count from mid term grade: 2711  
 Coding Assignment Doc: 277  
 Total GCCR Word Count: 4244
