@@ -40,6 +40,14 @@ We met at The Science Library to talk about our current codes for our project.
 ### Dev Notebook April 14th 2019: Team Meeting with Tim Watson, and Michael Dingess
 We met at the basement of William Young T. Library to work on our Coding Assignment Presentation. Since Nolan was sick, he could not come to our meeting at that time. I created the slides and we edited it based on what we were working on and implemented. We left the part of metrics to Nolan so that he would have a part to work on and to speak during presentation.
 
+For our project, our planned architecture design was using two models. One of them is OCR optimizing machine learning model, which is used to increase the accuracy of output image. The other one is Super-Resolution machine learning model, which is used to improve the resolution of output image. And the process was our application was given a compressed image, then user chooses one of these models to run, and finally the improved image would be saved to local system.
+
+But something has changed. Our implemented architecture design only includes Super-Resolution machine learning model since our limited time and running for a machine learning model costs several days to finish. Our process would keep almost same except users would not have a choice to run with OCR optimizing machine learning model.
+
+Meanwhile, We have finish out command line part so that user could type correct command to run our application. Here is an example of correct command: python3 ahmm_compression.py PATH/inputfile(s) -o PATH/outputfile(s) -algorithm=1. Here "python3" is the version of python installed in local system. "ahmm_compression.py" is the name of our application written in Python. Then user should type the path of inputfile(s) and if he/she wants, paths and names of outputfile(s) can also be settled. Although we only have Super-Resolution machine learning model at this time, we could have more models in the future, so that the algorithm could equal to two, three or even ten.
+
+The tip for our application is running version of Python must be 3.x.
+
 ### Dev Notebook April 16th 2019: Presentation Practice in Presentation U with Nolan Chancellor, Tim Watson, and Michael Dingess
 We Met at the basement of William Young T. Library to practice our presentation. We used projector which is much more professional than last time. We did not really organize our presentation before so that only me and Tim knew what we were responsible to talk about. Michael would do introduction and demo video. Nolan did not know he should talk about conclusion so he was not really fluent at that slide. 
 
